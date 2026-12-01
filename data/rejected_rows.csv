@@ -1,0 +1,56 @@
+source_line,reason,record_id,site,test_code,priority,received_at,started_at,completed_at,status,repeat_flag
+189,Missing receipt timestamp,X00005,Chennai,T02,Routine,,2026-06-15 05:16,2026-06-15 14:03,Completed,0
+284,Invalid timestamp order,X00026,Chennai,T04,Routine,2026-01-25 11:30,2025-12-31 23:00,2026-01-26 15:38,Completed,0
+463,Missing receipt timestamp,X00002,Bengaluru,T02,Routine,,2026-04-04 11:44,2026-04-04 20:17,Completed,0
+482,Invalid timestamp order,X00029,Hyderabad,T01,Routine,2026-02-16 17:21,2025-12-31 23:00,2026-02-17 05:23,Completed,0
+501,Invalid timestamp order,X00024,Hyderabad,T05,Urgent,2026-02-10 00:57,2025-12-31 23:00,2026-02-10 16:27,Completed,0
+537,Exact duplicate,R00509,Chennai,T03,Routine,2026-02-01 02:14,2026-02-01 14:20,2026-02-02 02:05,Completed,0
+585,Unknown test code,X00011,Chennai,T99,Routine,2026-06-19 10:30,2026-06-21 16:33,2026-06-22 05:19,Completed,0
+595,Unknown test code,X00014,Hyderabad,T99,Routine,2026-04-29 12:05,2026-04-30 00:57,2026-04-30 08:13,Completed,0
+630,Unknown test code,X00018,Chennai,T99,Routine,2026-04-16 16:35,2026-04-16 17:49,2026-04-17 02:22,Completed,0
+740,Exact duplicate,R02190,Chennai,T03,Urgent,2026-05-07 14:08,2026-05-07 16:30,2026-05-08 03:42,Completed,0
+746,Exact duplicate,R02009,Bengaluru,T01,Routine,2026-03-18 02:21,2026-03-18 09:46,2026-03-18 18:54,Completed,0
+773,Unknown test code,X00015,Chennai,T99,Routine,2026-04-28 22:55,2026-04-29 02:23,2026-04-29 08:50,Completed,0
+798,Invalid timestamp order,X00025,Hyderabad,T03,Routine,2026-02-16 22:58,2025-12-31 23:00,2026-02-18 00:46,Completed,0
+833,Invalid timestamp order,X00022,Chennai,T02,Routine,2026-06-29 17:34,2025-12-31 23:00,2026-06-30 15:45,Completed,0
+838,Exact duplicate,R00553,Chennai,T03,Routine,2026-06-22 23:54,2026-06-23 02:54,2026-06-23 12:05,Completed,0
+916,Invalid timestamp order,X00028,Bengaluru,T01,Urgent,2026-02-23 22:24,2025-12-31 23:00,2026-02-24 15:28,Completed,0
+931,Invalid timestamp order,X00027,Bengaluru,T05,Routine,2026-03-06 20:28,2025-12-31 23:00,2026-03-07 06:24,Completed,0
+1127,Exact duplicate,R01033,Bengaluru,T04,Urgent,2026-03-14 11:16,2026-03-15 03:34,2026-03-15 09:51,Completed,1
+1214,Exact duplicate,R00233,Hyderabad,T05,Routine,2026-03-24 21:22,2026-03-25 04:46,2026-03-25 12:03,Completed,0
+1230,Invalid timestamp order,X00021,Bengaluru,T03,Urgent,2026-01-07 09:35,2025-12-31 23:00,2026-01-08 02:13,Completed,0
+1265,Exact duplicate,R01839,Chennai,T02,Routine,2026-02-05 12:59,2026-02-05 21:15,2026-02-06 07:31,Completed,0
+1294,Exact duplicate,R01711,Bengaluru,T03,Routine,2026-04-13 17:32,2026-04-14 20:24,2026-04-15 06:36,Completed,0
+1396,Missing receipt timestamp,X00003,Chennai,T02,Routine,,2026-06-15 01:55,2026-06-15 05:13,Completed,0
+1401,Invalid timestamp order,X00023,Chennai,T01,Routine,2026-01-15 14:35,2025-12-31 23:00,2026-01-17 00:51,Completed,1
+1461,Exact duplicate,R01376,Bengaluru,T02,Urgent,2026-05-13 18:42,2026-05-14 00:23,2026-05-14 05:49,Completed,0
+1465,Missing receipt timestamp,X00008,Bengaluru,T03,Routine,,2026-01-09 06:19,2026-01-09 17:33,Completed,0
+1470,Exact duplicate,R00389,Hyderabad,T02,Routine,2026-03-27 19:38,2026-03-28 02:31,2026-03-28 11:42,Completed,0
+1477,Exact duplicate,R02238,Chennai,T05,Routine,2026-04-06 18:10,2026-04-07 02:53,2026-04-07 08:16,Completed,0
+1484,Exact duplicate,R02133,Chennai,T03,Routine,2026-03-30 15:38,2026-03-30 20:06,2026-03-31 07:58,Completed,0
+1489,Unknown test code,X00020,Chennai,T99,Routine,2026-02-09 17:11,2026-02-12 06:04,2026-02-12 17:08,Completed,1
+1509,Invalid timestamp order,X00030,Bengaluru,T03,Routine,2026-01-08 06:13,2025-12-31 23:00,2026-01-09 07:16,Completed,0
+1537,Unknown test code,X00019,Hyderabad,T99,Routine,2026-01-26 01:30,2026-01-26 11:01,2026-01-26 17:32,Completed,0
+1602,Unknown test code,X00016,Hyderabad,T99,Urgent,2026-03-14 10:35,2026-03-14 19:25,2026-03-15 05:25,Completed,0
+1621,Exact duplicate,R02362,Chennai,T02,Routine,2026-03-07 01:51,2026-03-07 14:35,2026-03-07 20:22,Completed,0
+1680,Exact duplicate,R01955,Chennai,T04,Routine,2026-06-17 15:14,2026-06-17 21:40,2026-06-18 02:16,Completed,0
+1726,Missing receipt timestamp,X00004,Hyderabad,T03,Routine,,2026-03-01 12:38,2026-03-02 06:33,Completed,1
+1748,Unknown test code,X00013,Chennai,T99,Routine,2026-01-28 08:24,2026-01-29 07:32,2026-01-29 19:07,Completed,0
+1760,Missing receipt timestamp,X00010,Chennai,T05,Routine,,2026-04-05 00:36,2026-04-05 06:07,Completed,0
+1781,Missing receipt timestamp,X00007,Hyderabad,T05,Routine,,2026-01-30 07:53,2026-01-30 10:58,Completed,0
+1864,Exact duplicate,R01677,Chennai,T02,Routine,2026-06-29 14:18,2026-06-29 20:28,2026-06-30 04:40,Completed,0
+1938,Unknown test code,X00012,Hyderabad,T99,Urgent,2026-01-09 09:42,2026-01-09 12:15,2026-01-09 20:41,Completed,0
+1983,Missing receipt timestamp,X00009,Bengaluru,T01,Routine,,2026-05-20 16:06,2026-05-20 23:33,Completed,0
+2011,Exact duplicate,R01144,Chennai,T03,Urgent,2026-05-15 12:59,2026-05-15 15:27,2026-05-16 04:00,Completed,0
+2013,Exact duplicate,R02383,Bengaluru,T05,Routine,2026-05-17 22:40,2026-05-18 17:41,2026-05-19 07:21,Completed,1
+2027,Exact duplicate,R00453,Chennai,T03,Routine,2026-02-12 09:58,2026-02-12 11:50,2026-02-13 12:41,Completed,0
+2092,Exact duplicate,R02117,Chennai,T01,Routine,2026-01-03 23:08,2026-01-05 17:21,2026-01-05 22:27,Completed,0
+2124,Exact duplicate,R00437,Chennai,T01,Routine,2026-01-29 05:10,2026-01-30 03:42,2026-01-30 13:09,Completed,0
+2205,Exact duplicate,R01458,Chennai,T02,Routine,2026-04-28 05:48,2026-04-28 12:44,2026-04-28 20:56,Completed,0
+2274,Exact duplicate,R01294,Chennai,T01,Urgent,2026-05-28 12:29,2026-05-29 11:54,2026-05-29 17:07,Completed,0
+2290,Exact duplicate,R02265,Chennai,T04,Routine,2026-03-02 08:20,2026-03-03 00:07,2026-03-03 03:44,Completed,0
+2313,Exact duplicate,R01167,Bengaluru,T04,Routine,2026-01-07 05:31,2026-01-07 18:30,2026-01-07 21:21,Completed,0
+2384,Missing receipt timestamp,X00006,Chennai,T01,Routine,,2026-06-27 04:53,2026-06-27 13:10,Completed,0
+2405,Missing receipt timestamp,X00001,Chennai,T03,Routine,,2026-04-09 11:59,2026-04-10 06:57,Completed,0
+2428,Exact duplicate,R00661,Bengaluru,T03,Routine,2026-02-15 06:23,2026-02-16 04:25,2026-02-16 16:12,Completed,0
+2453,Unknown test code,X00017,Bengaluru,T99,Routine,2026-01-09 00:52,2026-01-09 16:53,2026-01-09 23:42,Completed,0
