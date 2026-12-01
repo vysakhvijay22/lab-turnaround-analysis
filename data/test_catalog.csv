@@ -1,0 +1,6 @@
+test_code,test_name,routine_sla_hours,urgent_sla_hours
+T01,Water chemistry,36,18
+T02,Materials inspection,30,14
+T03,Stability review,48,24
+T04,Packaging checks,24,12
+T05,Product release,32,16
